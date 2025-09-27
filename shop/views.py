@@ -5,4 +5,4 @@ from django.http import HttpResponse
 
 #views
 def index(request):
-    return HttpResponse
+    return HttpResponse('Shop is working')

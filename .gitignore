@@ -1,0 +1,10 @@
+cd ~/Рабочий\ стол/LAB_5
+printf "%s\n" \
+"__pycache__/" \
+"*.py[cod]" \
+"*.egg-info/" \
+"db.sqlite3" \
+".env" \
+"venv/" \
+".venv/" \
+">>> END >>>" > .gitignore
